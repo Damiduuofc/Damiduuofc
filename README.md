@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<a href="https://damidu.me">
+<a href="https://damiduuofc.dev">
 <img src="https://img.shields.io/badge/Portfolio-0A1D47?style=for-the-badge&logo=googlechrome&logoColor=4FC3F7"/>
 </a>
 <a href="https://www.linkedin.com/in/damidu-abeysinghe/">
@@ -200,7 +200,7 @@ experimenting with new technologies and collaborating on meaningful ideas.
 
 <div align="center">
 
-<a href="https://damidu.me">
+<a href="https://damiduuofc.dev">
 <img src="https://img.shields.io/badge/🌐_Portfolio-0A1D47?style=for-the-badge&logoColor=white"/>
 </a>
 
